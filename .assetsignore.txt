@@ -1,8 +1,0 @@
-.git
-.git/
-.gitignore
-.wrangler
-.DS_Store
-.assetsignore
-README.md
-wrangler.toml
